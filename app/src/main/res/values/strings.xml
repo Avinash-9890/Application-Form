@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">AndroidUiWidgetsForm</string>
+
+    <string-array name="cities">
+        <item> Select City </item>
+        <item> Pune </item>
+        <item> Latur </item>
+        <item> Mumbai</item>
+        <item> Banglore</item>
+
+
+    </string-array>
+</resources>
